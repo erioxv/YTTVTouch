@@ -50,4 +50,5 @@ fork it, open the **Actions** tab, enable workflows, run **Build YTTVTouch**. yo
 ## 💛 credits
 
 made by [erioxv](https://github.com/erioxv), with Claude writing a lot of the code
+
 YT-TV app by timi2506. not affiliated with youtube or google
